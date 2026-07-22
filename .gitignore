@@ -1,0 +1,18 @@
+# .gitignore
+
+node_modules/
+dist/
+build/
+coverage/
+release/
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+
+# Локальная документация и правила владельца / агента (не на GitHub)
+local-docs/
+.cursor/
+.cursorrules

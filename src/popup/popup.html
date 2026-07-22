@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>СтопКлюч</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="popup">
+      <h1 class="popup__title">СтопКлюч</h1>
+      <p class="popup__status" id="status">Загрузка настроек…</p>
+
+      <label class="popup__row">
+        <span>Защита включена</span>
+        <input type="checkbox" id="enabledToggle" />
+      </label>
+
+      <p class="popup__section">Сайты</p>
+
+      <label class="popup__row">
+        <span>ChatGPT</span>
+        <input type="checkbox" id="chatgptToggle" data-site-key="siteChatgpt" />
+      </label>
+      <label class="popup__row">
+        <span>Claude</span>
+        <input type="checkbox" id="claudeToggle" data-site-key="siteClaude" />
+      </label>
+      <label class="popup__row">
+        <span>GigaChat</span>
+        <input type="checkbox" id="gigachatToggle" data-site-key="siteGigachat" />
+      </label>
+      <label class="popup__row">
+        <span>DeepSeek</span>
+        <input type="checkbox" id="deepseekToggle" data-site-key="siteDeepseek" />
+      </label>
+
+      <div class="popup__stat">
+        <span>Остановлено отправок</span>
+        <strong id="blockedCount">0</strong>
+      </div>
+
+      <button type="button" class="popup__reset" id="resetStats">
+        Сбросить счётчик
+      </button>
+
+      <p class="popup__hint">
+        Настройки и счётчик хранятся только локально. Текст сообщений и секреты
+        не сохраняются.
+      </p>
+    </main>
+    <script src="../shared/settings.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>

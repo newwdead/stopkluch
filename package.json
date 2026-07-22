@@ -1,0 +1,12 @@
+{
+  "name": "stopkluch",
+  "version": "0.2.1",
+  "private": true,
+  "description": "Локальная проверка текста на секреты перед отправкой в AI-чаты.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test src/detector/scanText.test.js",
+    "test:detector": "node --test src/detector/scanText.test.js",
+    "pack": "node scripts/pack-release.js"
+  }
+}
